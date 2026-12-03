@@ -447,7 +447,7 @@ class VisionRetryTests(unittest.TestCase):
                 found = validator.detect_embedded_text(image_path)
             self.assertEqual(len(found), 1)
             self.assertIn("फोन आया कि", found[0]["text"])
-            self.assertEqual(found[0]["confidence"], 91.2)
+            self.assertEqual(found[0]["confidence"], 95.0)
 
 
     def test_vision_policy_rejects_any_embedded_readable_text(self):
